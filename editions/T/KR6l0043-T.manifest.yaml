@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6l0043/T/v1
+canonical_location: https://kanripo.org/bkk/KR6l0043/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6l0043_001-T.yaml, hash: 'sha256:ab6ff2465e77ed04110fac94c833f6720498a30014b2c34a38b2ae5e6f4e4f43'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6l0043_001-T.markers.yaml, hash: 'sha256:4b66df3c0cd9a3e9a8bad4321a7460c16988ec42489f54b6aa222c183ca3493a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11246
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6l0043_T_001-0467b05.h.1
+    span:
+    - body
+    - 0
+    - 11246
+  label: 倶舍論頌疏正文
+  type: section
+  level: 2
+metadata:
+  title: 倶舍論頌疏正文
+  identifiers:
+    krp: KR6l0043
+    canon: T
+    vol: '64'
+    'no': '2253'
+  tags:
+    kr-categories: KR6l
+  source:
+    repository: tls-texts
+    path: data/tls/KR6l0043.xml
+  edition:
+    short: T
+hash: sha256:7f46929c3745712ec4e7fe9409d73d767853ee0772252ea33161f677e707b636
